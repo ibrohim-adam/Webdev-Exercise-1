@@ -90,6 +90,7 @@ header > img {
   height: 332px;
   text-align: center;
   padding: 60px;
+  margin: 0 auto;
 }
 
 .who-we-are span {
